@@ -19,10 +19,15 @@ Keep the root `AGENTS.md` and `CONTEXT.md` files concise maps for future readers
 3. If a documented folder contains `CONTEXT.md`, mention it and point readers there for detail.
 4. Keep paths, links and descriptions accurate. Do not add implementation detail that is likely to change.
 
+## Sibling markdown check
+
+- Whenever a directory in scope contains `CONTEXT.md` next to another markdown file, compare the sibling against `CONTEXT.md` for duplicated content.
+- If content overlaps, share a brief summary with the user and propose how to separate or merge it. Wait for their decision before editing either file.
+
 ## Writing rules
 
 - Write for readers who do not remember the old structure or know how everything works.
 - Describe what exists now, not how it used to behave.
 - Highlight important behaviour and places to go for more detail.
-- Sacrifice grammar for brevity: use no more than three clauses or sentences per entry.
+- Sacrifice grammar for brevity: default to a short fragment or one brief sentence per entry. Add words only to prevent ambiguity; three clauses or sentences is a hard ceiling, not a target.
 - Prefer short folder-table rows or CLI generated trees over long explanations.
