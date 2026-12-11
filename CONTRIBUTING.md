@@ -33,7 +33,7 @@ Instructions...
 
 1. Create a branch and make your change.
 2. Test the skill in a fresh consuming repo with both OpenCode and Claude (see below).
-3. Update the skill table in `README.md` if you add or rename a skill.
+3. Update the skill table in `AGENTS.md` if you add or rename a skill.
 4. Open a pull request describing what changed and how you tested it.
 
 ## Test a skill locally
@@ -58,4 +58,4 @@ git tag context-update-v1.0.0
 git push origin context-update-v1.0.0
 ```
 
-Use semantic versioning after the skill name. Document pin and update steps in the README when the release process changes.
+Use semantic versioning after the skill name. Document pin and update steps in AGENTS.md when the release process changes.
