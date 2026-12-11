@@ -11,6 +11,7 @@ Keep the root `AGENTS.md` and `CONTEXT.md` files concise maps for future readers
 
 - **After changes:** inspect the changed files and their surrounding structure. Update the parts of the target document affected by those changes.
 - **Review or lint:** read the full target document and everything it describes, including nested `CONTEXT.md` files. Check the whole document, not just the current diff.
+- **Agent tooling folders:** ignore root-level hidden folders such as `.opencode` and `.claude` when inspecting structure or updating markdown. Include them only when the user explicitly asks; never remove existing references.
 
 ## Workflow
 
