@@ -2,6 +2,8 @@
 
 Thanks for improving these skills. Keep them small, portable and useful in any project.
 
+New skills should follow the conventions the existing skills share, described in [README.md](README.md#conventions-the-skills-share).
+
 ## Skill format
 
 Each skill lives in its own directory and is self-contained:

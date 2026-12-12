@@ -28,7 +28,3 @@ Edit what is stale or what was asked for, and nothing else: no blanket upgrades,
 ### Brief, current, linked
 
 Write for a reader who is new to the code. Describe how things are now, not their history. Keep it short and link to sources: release notes, advisories, nested `CONTEXT.md` files.
-
-## Adding a skill
-
-See [CONTRIBUTING.md](CONTRIBUTING.md). New skills should follow the conventions above.
