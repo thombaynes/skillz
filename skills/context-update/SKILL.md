@@ -1,5 +1,5 @@
 ---
-name: Context Update
+name: context-update
 description: Update the root AGENTS.md or a CONTEXT.md to reflect the current folder structure and important behaviour. Use when asked to refresh repository context, document folders, or keep agent-facing documentation current.
 ---
 
