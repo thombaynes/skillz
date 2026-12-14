@@ -8,6 +8,7 @@ Shared, tool-agnostic agent skills for [OpenCode](https://opencode.ai) and [Clau
 | --- | --- |
 | `context-update` | Update the root `AGENTS.md` or a `CONTEXT.md` to reflect the current folder structure and important behaviour. Use when asked to refresh repository context, document folders, or keep agent-facing documentation current. |
 | `local-artifact` | Build a local self-contained HTML page (report, diagram, dashboard, explainer) in `artifacts/` and open it in the browser. Nothing is published or shared. |
+| `session-to-transcript` | Save a plain markdown transcript of the current Claude Code or OpenCode session (your messages and the agent's replies only) to `artifacts/` or a location you give. User-invoked in Claude Code. Needs `jq`; OpenCode support uses `opencode session export`. |
 | `tree` | Refresh the Folder Structure tree in `CONTEXT.md` (or `AGENTS.md` at the workspace root) to match the directory contents. |
 | `update-dependencies` | Bump a repo's dependencies within the current major and write the PR description with changelog and CVE tables. |
 
