@@ -17,7 +17,7 @@ Keep the root `AGENTS.md` and `CONTEXT.md` files concise maps for future readers
 
 1. Read the target file and inspect files within the selected scope.
 2. Update the current structure and important behaviour. Remove stale descriptions rather than explaining what changed.
-3. If a documented folder contains `CONTEXT.md`, mention it and point readers there for detail.
+3. If a documented folder has its own `CONTEXT.md` or `AGENTS.md`, describe the folder in one line by its purpose and point readers there. Don't list what's inside it (files, subfolders, repos, modules, counts): the child file owns that list, and a copy in the parent goes stale every time the child changes.
 4. Keep paths, links and descriptions accurate. Do not add implementation detail that is likely to change.
 
 ## Sibling markdown check
@@ -32,3 +32,4 @@ Keep the root `AGENTS.md` and `CONTEXT.md` files concise maps for future readers
 - Highlight important behaviour and places to go for more detail.
 - Sacrifice grammar for brevity: default to a short fragment or one brief sentence per entry. Add words only to prevent ambiguity; three clauses or sentences is a hard ceiling, not a target.
 - Prefer short folder-table rows or CLI generated trees over long explanations.
+- Avoid names and counts that change when a child folder changes (e.g. "the three repos", "`a`, `b` and `c`"); say "each repo" or point to the child file.
